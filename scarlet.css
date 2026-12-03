@@ -15,12 +15,5 @@ body:not(:has(.studio-layer,.lede)) nav{padding:8px 18px;border-radius:32px}
 a:focus-visible{outline:2px solid #fff3db;outline-offset:3px}
 @media(max-width:720px){body:has(.studio-layer)::before{background-image:linear-gradient(180deg,#680018c4,transparent 52%,#63001844),url(studio-portrait.webp?v=scarlet)}.studio-layer::after{background:linear-gradient(180deg,#680018c4,transparent 52%,#63001844)}}
 
-/* A neutral top coat changes the glass density without retinting the studio. */
-:root{--frost:linear-gradient(138deg,rgb(255 255 255/.24),rgb(255 255 255/.09) 32%,rgb(0 0 0/.09) 88%,rgb(255 255 255/.18));--glass-edge:inset 0 1.5px 1px #fffa,inset 0 -1px 1px #fff5,0 9px 26px #0002}
-nav,.cta,.contact{background-image:var(--frost),linear-gradient(145deg,#a40821d9,#97021bb8);box-shadow:var(--glass-edge)}
-.intro,body:has(.lede) ol,body:not(:has(.studio-layer,.lede)) main{background:var(--frost),rgb(0 0 0/.17);border:1px solid #fff6;border-radius:24px;box-shadow:var(--glass-edge);padding:clamp(16px,2.4vw,34px)}
-body:has(.lede) ol{margin-block:28px}body:has(.lede) li:first-child{border-top:0}
-body:not(:has(.studio-layer,.lede)) main{width:min(92%,780px);margin:24px auto}
-nav,.cta,.contact,.intro,.shelf-lens{-webkit-backdrop-filter:blur(19px);backdrop-filter:blur(19px)}
-.shelf-lens{box-shadow:var(--glass-edge)}
-@media(max-width:720px){.intro{max-width:100%}.intro p:last-of-type{margin-bottom:0}}
+/* The page shell isolates the scene, veil and foreground in that order. */
+.studio-veil{position:fixed;inset:0;z-index:-1;pointer-events:none;background:rgb(255 255 255 / .045);-webkit-backdrop-filter:blur(1px);backdrop-filter:blur(1px)}
