@@ -28,3 +28,7 @@ nav .language-menu{appearance:none;-webkit-appearance:none;box-sizing:border-box
 @media(max-width:350px){body:has(.studio-layer) nav{width:calc(100% + 12px);margin-inline:-6px}}
 @media(forced-colors:active){nav .language-menu{appearance:auto;background-image:none;padding-inline:8px}}
 @media(max-width:390px){body:has(.lede) nav{gap:6px;padding-inline:10px}body:has(.lede) nav a{padding-inline:5px}}
+
+html:lang(zh-Hans) .intro{container-type:inline-size;min-width:0}
+.intro .hero-title-zh{font-size:min(13.9cqi,5rem);line-height:1.13;letter-spacing:-.025em}
+.hero-title-zh span{display:block;white-space:nowrap}
